@@ -1,0 +1,162 @@
+
+/* Index - Login view */
+html, body {
+    height: 100%;
+}
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    -webkit-font-smoothing: antialiased;
+    background: linear-gradient(135deg, #f6f8ff 0%, #ffffff 60%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+}
+
+/* central card */
+.form_main {
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    background: linear-gradient(180deg, rgba(255,255,255,0.98), rgba(250, 250, 255, 0.308));
+    padding: 32px 28px;
+    box-shadow: 0 14px 40px rgba(18,28,70,0.08);
+    position: relative;
+    overflow: visible;
+    border-radius: 36px 18px 36px 18px / 24px 48px 24px 48px; /* asymmetric rounded corners */
+    
+}
+
+.form_main::before {
+    position: absolute;
+    content: "";
+    width: 320px;
+    height: 320px;
+    background: radial-gradient(circle at 30% 30%, rgba(162,104,255,0.95), rgba(162,104,255,0.18));
+    left: -140px;
+    bottom: -80px;
+    z-index: 0;
+    border-radius: 50%;
+    filter: blur(36px);
+}
+
+.heading {
+    font-size: 1.8rem;
+    color: #2e2e2e;
+    font-weight: 700;
+    margin: 2px 0 14px 0;
+    z-index: 2;
+    text-align: center;
+}
+
+.inputContainer {
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    z-index: 2;
+}
+
+.inputIcon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.85;
+}
+
+.inputField {
+    width: 100%;
+    min-height: 44px;
+    background-color: rgba(250,250,255,0.9);
+    border: 1px solid rgba(150,150,170,0.12);
+    border-radius: 12px;
+    margin: 8px 0;
+    color: #222;
+    font-size: 0.95em;
+    font-weight: 500;
+    box-sizing: border-box;
+    padding: 12px 14px 12px 40px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.6);
+    transition: box-shadow .16s ease, border-color .16s ease, transform .16s ease;
+}
+
+.inputField:focus {
+    outline: none;
+    border-color: rgba(162,104,255,0.9);
+    box-shadow: 0 8px 20px rgba(80,58,160,0.06);
+    transform: translateY(-1px);
+}
+
+.inputField::placeholder {
+    color: rgb(110, 110, 110);
+    font-size: 0.95em;
+    font-weight: 500;
+}
+
+#button {
+    z-index: 2;
+    position: relative;
+    width: 100%;
+    border: none;
+    background: linear-gradient(180deg, rgb(162, 104, 255), rgb(126, 84, 255));
+    height: 44px;
+    color: white;
+    font-size: 0.95em;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    margin: 12px 0 6px 0;
+    cursor: pointer;
+    border-radius: 12px;
+    box-shadow: 0 10px 26px rgba(90,60,170,0.12);
+    transition: transform .16s ease, box-shadow .16s ease, filter .12s ease;
+}
+
+#button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.03);
+    box-shadow: 0 18px 38px rgba(90,60,170,0.16);
+}
+
+.forgotLink {
+    z-index: 2;
+    font-size: 0.85em;
+    font-weight: 600;
+    color: rgb(66, 30, 150);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 12px;
+    text-align: center;
+    display: block;
+    margin-top: 6px;
+}
+
+.signin-link {
+    text-align: center;
+    margin-top: 15px;
+    color: #666;
+    font-size: 14px;
+    z-index: 2;
+}
+
+.signin-link a {
+    color: #a268ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.signin-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .form_main { padding: 22px; border-radius: 26px; }
+    .heading { font-size: 1.3rem; }
+    .inputField { min-height: 42px; padding-left: 40px; }
+}
+
